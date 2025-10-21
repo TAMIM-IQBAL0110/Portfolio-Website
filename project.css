@@ -1,0 +1,126 @@
+.project{
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f1b;
+  color: white;
+}
+
+.section-header {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+
+.section-header h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  background: linear-gradient(to right, #4f8dfd, #ef5cd7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-header p {
+  color: #aaa;
+  font-size: 1.1em;
+}
+
+.underline {
+  height: 3px;
+  width: 50px;
+  margin: 15px auto 0;
+  background-color: #ae7eff;
+  border-radius: 5px;
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-top: 30px;
+  gap:20px;
+  min-height: 90%;
+  width: 100%;
+}
+
+.project-card {
+  background-color: #15161e;
+  border: 1px solid #2c2d3a;
+  border-radius: 12px;
+  padding: 20px 20px;
+  width: 45%;
+  height: 300px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.project-title {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background-color: #5a2992;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75em;
+}
+
+.project-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.95em;
+  color: #ccc;
+}
+
+.github-link {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #69a6ff;
+  text-decoration: none;
+}
+
+.star {
+  background-color: gold;
+  color: black;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+.github-icon {
+  width: 20px;
+  height: 20px;
+}
+
+@media(max-width:650px){
+  .projects-container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .project-card {
+    width: 90%;
+    height: 250px;
+  }
+}
+@media(max-width:450px){
+  .project-card {
+    width: 98%;
+    height: 335px;
+  }
+}

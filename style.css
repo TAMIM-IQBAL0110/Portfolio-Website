@@ -7,24 +7,34 @@
     box-sizing: border-box;
     /* min-height: 100vh; */
 }
+section {
+  min-height: 100vh;
+  padding: 1rem 1rem;
+  box-sizing: border-box;
+}
 :root {
-  --bg-color: #fff;
-  --snd-bg-color: #d5fdf9;
-  --text-color: #000;
-  --main-color: #007f73;
+  --bg-color: black;
+  --snd-bg-color: #0f0f1b;
+  --text-color: #fff;
+  --main-color: #59B2F4;
+}
+header{
+  position:sticky;
+  top:0;
+  z-index: 1000;
 }
 .navbar{
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100px;
+  height: 70px;
   width: 100%;
-  position:sticky;
-  top:0;
-  background:var(--main-color);
-  box-shadow: 0 10px 20px rgb(0,0,0,0.5);
+  background:var(--bg-color);
+  border:10px solid transparent;
+  box-shadow: 6px 6px 20px rgba(0,0,0,0.3);
   z-index: 999;
   backdrop-filter: blur(10px);
+  color:var(--text-color);
 }
 
 /* work on navbar-container class */
@@ -37,13 +47,15 @@
   max-width: 1600px;
 }
 .logo{
-  color:var(--bg-color);
+   background: linear-gradient(to right, #4f8dfd, #ef5cd7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 2rem;
-  font-weight: 700;
-  columns: var(--text-color);
+  font-weight: 550;
   text-decoration: none;
   cursor:pointer;
   transition:0.3s ease;
+  font-family:sans-serif;
 }
 .logo:hover{
   transform: scale(1.05);
@@ -52,26 +64,26 @@
 .navbar-container .navbar-menu{
   display: flex;
   text-align: center;
-  gap:2rem;
+  gap:1.2rem;
   list-style-type:none;
 }
 .navbar-container .navbar-menu li a{
   text-decoration: none;
-  color:var(--bg-color);
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   font-weight: 500;
   padding: 3px 20px;
   border-radius:20px;
   border:2px solid transparent;
   transition: all 0.3s ease;
   white-space:nowrap;
+  background-color: var(--snd-bg-color);
 
 }
 .navbar-container .navbar-menu li a:hover,
 .navbar-container .navbar-menu li a.active{
-  color:#162530;
-  background-color: aquamarine;
-  border:2px solid aquamarine;
+  color:var(--text-color);
+  background-color:var(--main-color);
+  border:2px solid transparent;
 }
 
 /* navbar toggle button */
@@ -165,4 +177,15 @@
     font-size: 1.2rem;
     padding:3px 15px;
   }
+}
+.heading{
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top:60px;
+  padding-bottom:30px;
+  background: linear-gradient(to right, #4f8dfd, #ef5cd7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
